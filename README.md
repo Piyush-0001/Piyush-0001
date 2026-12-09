@@ -84,19 +84,6 @@ An Android application designed to digitize village-level cricket tournaments th
 
 `Kotlin` `Jetpack Compose` `Firebase` `Android Studio`
 
-<!-- ==================== GITHUB ACTIVITY ==================== -->
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Piyush-0001&theme=tokyonight" width="100%" alt="Contribution overview"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Piyush-0001&theme=tokyonight" width="48%" alt="GitHub statistics"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Piyush-0001&theme=tokyonight" width="48%" alt="Repository languages"/>
-
-</div>
 
 <!-- ==================== CONTACT ==================== -->
 
@@ -109,6 +96,9 @@ An Android application designed to digitize village-level cricket tournaments th
 </a>
 
 <!-- Add LinkedIn and email links here when ready -->
+<a href="https://www.linkedin.com/in/piyushpriy/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
 </div>
 
